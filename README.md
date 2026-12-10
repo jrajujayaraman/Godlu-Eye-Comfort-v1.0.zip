@@ -3,6 +3,10 @@
 
 ## Overview
 Godlu Eye Comfort helps reduce eye strain during extended desktop and reading sessions by automating monitor hardware brightness, contrast, Windows DPI scaling, browser/web layout zoom, and eye-comfort prompts in one simple utility.
+## Key Features
+* **Eye Comfort & Display Tuning:** Adjusts screen comfort settings such as brightness, contrast, and display scaling for less eye strain.
+* **Page Zoom / Layout Scaling:** Enlarges page layout scaling so text and elements are easier to read comfortably without squinting.
+* **Background Tray Control:** Runs quietly in the system tray for quick access without cluttering your screen.
 
 ## System Requirements
 * **Operating System:** Windows 10 or Windows 11 (single-display setup)
