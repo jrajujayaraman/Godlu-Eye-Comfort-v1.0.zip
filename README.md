@@ -30,3 +30,12 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
 2. Paste the command below into PowerShell and press **Enter**:
    ```powershell
    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+   https://github.com/jrajujayaraman/Godlu-Eye-Comfort-v1.0.zip
+   https://github.com/jrajujayaraman/Godlu-Eye-Comfort-v1.0.zip
+   ### Important Windows 11 First-Run Notes
+   
+   **Unblock the Downloaded Files:** Before running, right-click the `.ps1` file (and the `.exe` helpers if needed) → **Properties** → check **Unblock** at the bottom → click **OK**. (Windows 11 Smart App Control or Defender may warn on unsigned community scripts.)
+Important INstructions:
+### Important Windows 11 First-Run Notes
+1. **Unblock the Downloaded Files:** Before running, right-click the `.ps1` file (and the `.exe` helpers if needed) → **Properties** → check **Unblock** at the bottom → click **OK**. (Windows 11 Smart App Control or Defender may warn on unsigned community scripts.)
+2. **Find the Yellow Tray Icon (`^`):** On Windows 11, new system tray icons are hidden by default. Click the **Show hidden icons (`^`)** up-arrow near the bottom-right clock on your taskbar to find the **yellow Godlu Eye Comfort icon** (you can drag it onto the main taskbar so it stays visible).
