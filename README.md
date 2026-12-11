@@ -25,6 +25,21 @@ Godlu Eye Comfort helps reduce eye strain during extended desktop and reading se
 * `SetDpi.exe` (unmodified helper utility)
 * `README.txt` (instruction guide)
 
+## Screenshots
+
+### Settings Input Box
+![Settings input box](settings-box.png)
+
+### In-Page Zoom View
+![In-page zoom view](zoom-demo.png)
+
+## Download & Security Verification
+Download the `.zip` package **only** from the **[Releases](../../releases)** page on the right side of this repository.
+
+- **Official SHA-256 Checksum:** `c13444e311168cc2c3cbdba1edafd577a9628ce625763424b3c454d068238f22`
+- **Verify Before Running (Optional):** Open PowerShell in the folder containing the downloaded `.zip` and run:
+  ```powershell
+  Get-FileHash .\YourFileName.zip -Algorithm SHA256 | Format-List
 ## How to Use
 
 ### 1. Extract the Folder
