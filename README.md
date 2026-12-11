@@ -5,6 +5,31 @@
 Godlu Eye Comfort helps reduce eye strain during extended desktop and reading sessions by automating monitor hardware brightness, contrast, Windows DPI scaling, browser/web layout zoom, and eye-comfort prompts in one simple utility.
 ## Acknowledgments
 * Thanks to **NirSoft** for their command-line monitor utilities and to the developer of **SetDPI** for making display scaling control possible.
+## Why I Built Godlu Eye Comfort
+
+> *"Comfortable screens shouldn't require complicated settings—
+> especially when aging eyes or conditions like glaucoma make
+> reading exhausting."*
+
+**Godlu Eye Comfort** was created with a simple, heartfelt objective
+to share a free, one-click Windows display helper for older adults,
+readers managing eye conditions such as glaucoma, and anyone tired
+of harsh, glaring screens.
+
+Originally inspired by discussions in the **FitEyes** community,
+this pack brings together the essential visual adjustments that
+matter most for strained eyes:
+
+- ✅ **Balanced Contrast & Softer Brightness First:** Tames harsh
+  screen glare before eye fatigue sets in.
+- ✅ **Instant Large, Readable Text:** Scales Windows DPI and browser
+  layouts so words stay clear without squinting.
+- ✅ **Instant Screen Area Zoom on Any Page:** Magnifies fine print
+  or hard-to-read sections right where you are looking.
+- ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at
+  regular intervals to look away into the distance and restore a
+  healthy blinking rate.
+
 ## Key Features
 * **Eye Comfort & Display Tuning:** Adjusts screen comfort settings such as brightness, contrast, and display scaling for less eye strain.
 * **Page Zoom / Layout Scaling:** Enlarges page layout scaling so text and elements are easier to read comfortably without squinting.
