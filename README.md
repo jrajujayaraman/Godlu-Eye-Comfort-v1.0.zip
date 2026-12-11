@@ -39,7 +39,7 @@ Download the `.zip` package **only** from the **[Releases](../../releases)** pag
 - **Official SHA-256 Checksum:** `c13444e311168cc2c3cbdba1edafd577a9628ce625763424b3c454d068238f22`
 - **Verify Before Running (Optional):** Open PowerShell in the folder containing the downloaded `.zip` and run:
   ```powershell
-  Get-FileHash .\YourFileName.zip -Algorithm SHA256 | Format-List
+  Get-FileHash .\Godlu-Eye-Comfort-v1.0.zip -Algorithm SHA256 | Format-List
 ## How to Use
 
 ### 1. Extract the Folder
