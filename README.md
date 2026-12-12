@@ -30,6 +30,23 @@ matter most for strained eyes:
   regular intervals to look away into the distance and restore a
   healthy blinking rate.
 
+## Why Contrast First, Then Brightness?
+
+Most people turn down screen brightness first when their eyes feel tired—
+but lowering brightness alone dims both the background and the text,
+leaving faint grey letters that make aging or sensitive eyes strain harder.
+
+**Godlu Eye Comfort** follows a two-step visual order instead:
+
+1. **Set Contrast First (Text Clarity):** Defines a clean, sharp separation
+   between dark letters and the white background so every word stays crisp.
+2. **Adjust Brightness Second (Glare Comfort):** Softens the overall screen
+   backlight to a gentle, comfortable glow without washing out the letters.
+
+With our sliders and one-click preset, you can lock in crisp contrast first
+and fine-tune brightness to whatever feels most restful for your eyes.
+profile instantly.
+
 ## Key Features
 * **Eye Comfort & Display Tuning:** Adjusts screen comfort settings such as brightness, contrast, and display scaling for less eye strain.
 * **Page Zoom / Layout Scaling:** Enlarges page layout scaling so text and elements are easier to read comfortably without squinting.
