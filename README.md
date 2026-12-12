@@ -58,6 +58,9 @@ matter most for strained eyes:
 ### In-Page Zoom View
 ![In-page zoom view](zoom-demo.png)
 
+### Zina Distant-View & Blink Reminder
+![Zina Eye Blink and Distant View Alert](zina-blink-alert.png)
+
 ## Download & Security Verification
 Download the `.zip` package **only** from the **[Releases](../../releases)** page on the right side of this repository.
 
