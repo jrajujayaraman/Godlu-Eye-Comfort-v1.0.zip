@@ -16,7 +16,7 @@ to share a free, one-click Windows display helper for older adults,
 readers managing eye conditions such as glaucoma, and anyone tired
 of harsh, glaring screens.
 
-Originally inspired by discussions in the **FitEyes** community,
+Originally inspired by insight from the **FitEyes** community,
 this pack brings together the essential visual adjustments that
 matter most for strained eyes:
 
