@@ -85,6 +85,13 @@ Download the `.zip` package **only** from the **[Releases](../../releases)** pag
 - **Verify Before Running (Optional):** Open PowerShell in the folder containing the downloaded `.zip` and run:
   ```powershell
   Get-FileHash .\Godlu-Eye-Comfort-v1.0.zip -Algorithm SHA256 | Format-List
+
+## Security & Authenticity Notice
+
+* **Official Source Only:** Only download **Godlu Eye Comfort** directly from this official GitHub repository. Do not trust modified copies shared on third-party sites.
+* **Verify Before Running:** Check the **SHA-256 hash** of your downloaded file against the official hash listed above. If the hash does not match, do not run the file.
+* **No Liability for Modified Copies:** The author is only responsible for the unmodified files published in this repository and is not liable for third-party alterations.
+
 ## How to Use
 
 ### 1. Extract the Folder
