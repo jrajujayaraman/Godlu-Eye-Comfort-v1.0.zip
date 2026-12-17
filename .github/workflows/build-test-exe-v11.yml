@@ -1,0 +1,52 @@
+name: Build Test EXE (Private Artifact Only)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  compile-exe:
+    runs-on: windows-latest
+
+    steps:
+      - name: 1. Checkout repository files
+        uses: actions/checkout@v4
+
+      - name: 2. Install ps2exe module
+        shell: pwsh
+        run: |
+          Install-Module -Name ps2exe -Scope CurrentUser -Force
+
+      - name: 3. Compile .PS1 into .EXE
+        shell: pwsh
+        run: |
+          $ps1File  = "Godlu Eye comfort MODIFIED .PS1"
+          $exeFile  = "Godlu-Eye-Comfort.exe"
+          $iconFile = "eye_comfort.ico"
+
+          if (-not (Test-Path -LiteralPath $iconFile)) {
+            throw "Icon file not found: $iconFile"
+          }
+
+          Invoke-ps2exe `
+            -inputFile $ps1File `
+            -outputFile $exeFile `
+            -iconFile $iconFile `
+            -noConsole `
+            -title "Godlu Eye Comfort" `
+            -version "1.1.0.0"
+
+      - name: 4. Generate SHA-256 Checksum
+        shell: pwsh
+        run: |
+          $hash = (Get-FileHash -LiteralPath "Godlu-Eye-Comfort.exe" -Algorithm SHA256).Hash
+          "$hash  Godlu-Eye-Comfort.exe" | Set-Content -Path "GODLU-EXE-SHA256.txt" -Encoding utf8
+          Get-Content -Path "GODLU-EXE-SHA256.txt"
+
+      - name: 5. Save Private Test Download
+        uses: actions/upload-artifact@v4
+        with:
+          name: Godlu-Eye-Comfort-EXE-Test
+          path: |
+            Godlu-Eye-Comfort.exe
+            GODLU-EXE-SHA256.txt
+          retention-days: 7
