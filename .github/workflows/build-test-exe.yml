@@ -19,22 +19,28 @@ jobs:
       - name: 3. Compile .PS1 into .EXE
         shell: pwsh
         run: |
-          # Set $ps1File to the exact .ps1 filename stored in your GitHub repo
           $ps1File  = "Godlu Eye comfort MODIFIED .PS1"
           $exeFile  = "Godlu-Eye-Comfort.exe"
           $iconFile = "eye_comfort.ico"
 
-          if (Test-Path $iconFile) {
-            Invoke-ps2exe -inputFile "$ps1File" -outputFile "$exeFile" -iconFile "$iconFile" -noConsole -title "Godlu Eye Comfort" -version "1.1.0.0"
-          } else {
-            Invoke-ps2exe -inputFile "$ps1File" -outputFile "$exeFile" -noConsole -title "Godlu Eye Comfort" -version "1.1.0.0"
+          if (-not (Test-Path -LiteralPath $iconFile)) {
+            throw "Icon file not found: $iconFile"
           }
+
+          Invoke-ps2exe `
+            -inputFile $ps1File `
+            -outputFile $exeFile `
+            -iconFile $iconFile `
+            -noConsole `
+            -title "Godlu Eye Comfort" `
+            -version "1.1.0.0"
 
       - name: 4. Generate SHA-256 Checksum
         shell: pwsh
         run: |
-          Get-FileHash "Godlu-Eye-Comfort.exe" -Algorithm SHA256 |
-            Format-Table Hash, Path -AutoSize | Out-String | Set-Content "GODLU-EXE-SHA256.txt"
+          $hash = (Get-FileHash -LiteralPath "Godlu-Eye-Comfort.exe" -Algorithm SHA256).Hash
+          "$hash  Godlu-Eye-Comfort.exe" | Set-Content -Path "GODLU-EXE-SHA256.txt" -Encoding utf8
+          Get-Content -Path "GODLU-EXE-SHA256.txt"
 
       - name: 5. Save Private Test Download
         uses: actions/upload-artifact@v4
