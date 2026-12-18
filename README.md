@@ -9,7 +9,7 @@ Godlu Eye Comfort helps reduce eye strain during extended desktop and reading se
 
 > *"Comfortable screens shouldn't require complicated settings—
 > especially when aging eyes or conditions like glaucoma make
-> reading exhausting."*
+> reading exhausting."* GODLU Name God Look .Vision is gods gift to mankind ,look is phonetically called Luk, I took the last letter K out , to get GoDlu
 
 **Godlu Eye Comfort** was created with a simple, heartfelt objective
 to share a free, one-click Windows display helper for older adults,
