@@ -58,6 +58,7 @@ profile instantly.
 * **Display Hardware:**
   * **Desktop PC with an external monitor (DDC/CI enabled) or a laptop connected to a single external monitor:** Full support for brightness, contrast, Windows DPI scaling, and browser zoom.
   * **Laptop built-in screen only:** Windows DPI scaling and browser zoom work normally, while hardware contrast adjustment is not supported by internal laptop panels.
+  * ### Windows 10 & Windows 11 Note: On Windows 10, Godlu-Eye-Comfort.exe may trigger a Windows Defender/SmartScreen warning—select More info → Run anyway (or run the .ps1 script instead). On Windows 11, Smart App Control (SAC) will generally block the .exe by default, so run God***
 
 ## Included Files
 * Godlu Eye Comfort script (`.ps1`)
