@@ -20,15 +20,11 @@ Originally inspired by insight from the **FitEyes** community,
 this pack brings together the essential visual adjustments that
 matter most for strained eyes:
 
-- ✅ **Balanced Contrast & Softer Brightness First:** Tames harsh
-  screen glare before eye fatigue sets in.
-- ✅ **Instant Large, Readable Text:** Scales Windows DPI and browser
-  layouts so words stay clear without squinting.
-- ✅ **Instant Screen Area Zoom on Any Page:** Magnifies fine print
-  or hard-to-read sections right where you are looking.
-- ✅ **Quick Area Zoom (`Ctrl + Alt + Z`):** Toggle zoom on tiny text (like N8 print) anytime without changing your whole screen layout.
+- ✅ **Balanced Contrast & Softer Brightness First:** Tames harsh screen glare before eye fatigue sets in.
+- ✅ **Instant Large, Readable Text:** Scales Windows DPI and browser layouts so words stay clear without squinting.
+- ✅ **Quick Area Zoom (`Ctrl + Alt + Z`):** Magnifies tiny print (like N8 text) or hard-to-read sections right where you are looking, without changing your whole screen layout.
 - ✅ **Browser Layout Scale Dropdown:** Pick your preferred webpage scale from the dropdown (notes included right inside the window).
-
+- ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at regular intervals to look away into the distance and restore a healthy blinking rate.
   
 - ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at
   regular intervals to look away into the distance and restore a
