@@ -25,11 +25,6 @@ matter most for strained eyes:
 - ✅ **Quick Area Zoom (`Ctrl + Alt + Z`):** Magnifies tiny print (like N8 text) or hard-to-read sections right where you are looking, without changing your whole screen layout.
 - ✅ **Browser Layout Scale Dropdown:** Pick your preferred webpage scale from the dropdown (notes included right inside the window).
 - ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at regular intervals to look away into the distance and restore a healthy blinking rate.
-  
-- ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at
-  regular intervals to look away into the distance and restore a
-  healthy blinking rate.
-
 ## Why Contrast First, Then Brightness?
 
 Most people turn down screen brightness first when their eyes feel tired—
