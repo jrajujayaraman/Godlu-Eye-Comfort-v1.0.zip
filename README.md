@@ -26,6 +26,10 @@ matter most for strained eyes:
   layouts so words stay clear without squinting.
 - ✅ **Instant Screen Area Zoom on Any Page:** Magnifies fine print
   or hard-to-read sections right where you are looking.
+- ✅ **Quick Area Zoom (`Ctrl + Alt + Z`):** Toggle zoom on tiny text (like N8 print) anytime without changing your whole screen layout.
+- ✅ **Browser Layout Scale Dropdown:** Pick your preferred webpage scale from the dropdown (notes included right inside the window).
+
+  
 - ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at
   regular intervals to look away into the distance and restore a
   healthy blinking rate.
