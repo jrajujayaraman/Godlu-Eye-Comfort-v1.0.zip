@@ -22,7 +22,7 @@ matter most for strained eyes:
 
 - ✅ **Balanced Contrast & Softer Brightness First:** Tames harsh screen glare before eye fatigue sets in.
 - ✅ **Instant Large, Readable Text:** Scales Windows DPI and browser layouts so words stay clear without squinting.
-- ✅ **Quick Area Zoom (`Ctrl + Alt + Z`):** Magnifies tiny print (like N8 text) or hard-to-read sections right where you are looking, without changing your whole screen layout.
+- ✅ Quick Area Zoom Toggle (Ctrl + Alt + Z): Press once to magnify tiny print (like N8 text) right where you are looking, and press again to zoom back out and close it—without changing your whole screen layout.
 - ✅ **Browser Layout Scale Dropdown:** Pick your preferred webpage scale from the dropdown (notes included right inside the window).
 - ✅ **Gentle Distant-View & Blink Reminders (Zina):** Prompts you at regular intervals to look away into the distance and restore a healthy blinking rate.
 ## Why Contrast First, Then Brightness?
