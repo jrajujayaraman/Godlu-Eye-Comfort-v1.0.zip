@@ -82,3 +82,36 @@ Download the `.zip` package **only** from the **[Releases](../../releases)** pag
 - **Verify Before Running (Optional):** Open PowerShell in the folder containing the downloaded `.zip` and run:
   ```powershell
   Get-FileHash .\Godlu-Eye-Comfort-v1.0.zip -Algorithm SHA256 | Format-List
+  ```
+
+  ## Security & Authenticity Notice
+
+* **Official Source Only:** Only download **Godlu Eye Comfort** directly from this official GitHub repository. Do not trust modified copies shared on third-party sites.
+* **Third-Party Tool Terms:** `ControlMyMonitor.exe` is NirSoft freeware and must be redistributed unmodified with its original files; `SetDpi.exe` is included unmodified as a helper utility.
+* **Verify Before Running:** Check the **SHA-256 hash** of your downloaded file against the official hash listed above. If the hash does not match, do not run the file.
+* **No Liability for Modified Copies:** The author is only responsible for the unmodified files published in this repository and is not liable for third-party alterations.
+
+## How to Use
+
+### 1. Extract the Folder
+Extract all files from the ZIP archive into a permanent folder on your PC (for example, `C:\Godlu`). Do not run the script directly from inside the zipped folder.
+
+### 2. One-Time PowerShell Unlock
+Windows blocks local PowerShell scripts by default. You only need to unlock this once on your PC:
+1. Press the **Windows key**, type `PowerShell`, and press **Enter**.
+2. Paste this command into PowerShell and press **Enter**: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
+## Important Instructions: Windows 10 & Windows 11 First-Run Notes
+
+> [!NOTE]
+> **Windows 10 & Windows 11 Upgraded PCs (SAC Off):** `Godlu-Eye-Comfort.exe`, along with its helper utilities (`SetDpi.exe` and `ControlMyMonitor.exe`), are **unsigned freeware and helper tools**. On **Windows 10**—and on **Windows 11 PCs upgraded from Windows 10** (where Smart App Control is typically **Off** by default)—you may see a **Windows Defender / SmartScreen** prompt on first run. Simply click **More info → Run anyway** (or run the `.ps1` script instead, and verify the **SHA-256 checksum** if you wish).
+
+> [!TIP]
+> **Windows 11 Fresh Installs (Smart App Control On):** On clean Windows 11 installs where **Smart App Control (SAC)** is **On**, Windows will generally block unsigned `.exe` files. Although recent Windows 11 updates let you toggle SAC **On/Off** in Windows Security, **you do not need to disable it**—simply leave SAC on and run **`Godlu Eye comfort MODIFIED .PS1`** in PowerShell instead.
+
+1. **Allow Local Scripts (One-Time Setup):** Open Windows PowerShell (`Win + R` → type `powershell` → press `Enter`) and run:
+   `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+   (This applies only to your current user account, not system-wide.)
+   - *Alternative if Right-Click Fails or Closes Quickly:* Open Windows PowerShell, type `powershell -ExecutionPolicy Bypass -File ` (with a trailing space), drag and drop `Godlu Eye comfort MODIFIED .PS1` (not just a folder) into the window, and press `Enter`.
+   - If the path contains spaces and did not auto-quote, wrap the path in double quotes (for example: `powershell -ExecutionPolicy Bypass -File "C:\Path\To\Godlu Eye comfort MODIFIED .PS1"`).
+2. **Find the Yellow Tray Icon (`^`):** On Windows 10 and Windows 11, new system tray icons may be hidden in the overflow area by default. Click the **Show hidden icons (`^`)** up-arrow near the bottom-right clock on your taskbar to find the yellow Godlu Eye Comfort icon (you can drag it onto the main taskbar so it stays visible).
