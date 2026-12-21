@@ -105,10 +105,10 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
 ## Important Instructions: Windows 10 & Windows 11 First-Run Notes
 
 > [!NOTE]
-> **Windows 10 Users & Unsigned Tools:** `Godlu-Eye-Comfort.exe`, along with its helper utilities (`SetDpi.exe` and `ControlMyMonitor.exe`), are **free, unsigned open-source/freeware tools**. Because they do not carry a paid commercial certificate, **Windows Defender/SmartScreen** may show a warning on first run—click **More info → Run anyway** (or run the `.ps1` script instead, and verify the **SHA-256 checksum** if you wish).
+> **Windows 10 & Windows 11 Upgraded PCs (SAC Off):** `Godlu-Eye-Comfort.exe`, along with its helper utilities (`SetDpi.exe` and `ControlMyMonitor.exe`), are **free, unsigned open-source/freeware tools**. On **Windows 10**—and on **Windows 11 PCs upgraded from Windows 10** (where Smart App Control is typically **Off** by default)—you may see a **Windows Defender / SmartScreen** prompt on first run. Simply click **More info → Run anyway** (or run the `.ps1` script instead, and verify the **SHA-256 checksum** if you wish).
 
 > [!TIP]
-> **Windows 11 Users:** Because **Smart App Control (SAC)** on Windows 11 will generally block the `.exe` by default, run **`Godlu Eye comfort MODIFIED .PS1`** in PowerShell instead.
+> **Windows 11 Fresh Installs (Smart App Control On):** On clean Windows 11 installs where **Smart App Control (SAC)** is **On**, Windows will generally block unsigned `.exe` files. Although recent Windows 11 updates let you toggle SAC **On/Off** in Windows Security, **you do not need to disable it**—simply leave SAC on and run **`Godlu Eye comfort MODIFIED .PS1`** in PowerShell instead.
 
 1. **Allow Local Scripts (One-Time Setup):** Open Windows PowerShell (`Win + R` → type `powershell` → press `Enter`) and run:
    `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
