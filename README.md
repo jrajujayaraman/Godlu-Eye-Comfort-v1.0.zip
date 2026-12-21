@@ -102,15 +102,15 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
    ### Important Windows 11 First-Run Notes
    
    **Unblock the Downloaded Files:** Before running, right-click the `.ps1` file (and the `.exe` helpers if needed) → **Properties** → check **Unblock** at the bottom → click **OK**. (Windows 11 Smart App Control or Defender may warn on unsigned community scripts.)
-### Important Instructions: Windows 10 & Windows 11 First-Run Notes
+## Important Instructions: Windows 10 & Windows 11 First-Run Notes
+
+> [!NOTE]
+> **Windows Warnings:** `Godlu-Eye-Comfort.exe`, along with its trusted helper utilities (`SetDpi.exe` and `ControlMyMonitor.exe`), are **free, unsigned open-source/freeware tools**. Because they do not carry a paid commercial certificate, **Windows SmartScreen** may show a prompt on first run—click **More info → Run anyway** (and verify the **SHA-256 checksum** if you wish). On PCs with **Windows Smart App Control** turned on, unsigned apps may be blocked unless that setting is turned off.
 
 1. **Unblock the Downloaded Files:** Before running, right-click the `.ps1` file (and the `.exe` helpers if needed) → **Properties** → check **Unblock** at the bottom → click **OK**. (Windows Defender / SmartScreen or Windows 11 Smart App Control may warn on unsigned community scripts.)
-2. **Allow Local Scripts (One-Time Setup):** Open **Windows PowerShell** (`Win + R` → type `powershell` → press `Enter`) and run:
-   ```powershell
-   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-   ```
-   *(This applies only to your current user account, not system-wide.)*
-3. **Alternative if Right-Click Fails or Closes Quickly:**
-   * Open **Windows PowerShell**, type `powershell -ExecutionPolicy Bypass -File ` (with a trailing space), **drag and drop the `.ps1` script file** (not just a folder) into the window, and press `Enter`.
-   * If the path contains spaces and did not auto-quote, wrap the path in double quotes (for example: `powershell -ExecutionPolicy Bypass -File "C:\Path\To\Godlu Eye Comfort.ps1"`).
-4. **Find the Yellow Tray Icon (`^`):** On Windows 10 and Windows 11, new system tray icons may be hidden in the overflow area by default. Click the **Show hidden icons (`^`)** up-arrow near the bottom-right clock on your taskbar to find the yellow **Godlu Eye Comfort** icon (you can drag it onto the main taskbar so it stays visible).
+2. **Allow Local Scripts (One-Time Setup):** Open Windows PowerShell (`Win + R` → type `powershell` → press `Enter`) and run:
+   `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+   (This applies only to your current user account, not system-wide.)
+   - *Alternative if Right-Click Fails or Closes Quickly:* Open Windows PowerShell, type `powershell -ExecutionPolicy Bypass -File ` (with a trailing space), drag and drop the `.ps1` script file (not just a folder) into the window, and press `Enter`.
+   - If the path contains spaces and did not auto-quote, wrap the path in double quotes (for example: `powershell -ExecutionPolicy Bypass -File "C:\Path\To\Godlu Eye Comfort.ps1"`).
+3. **Find the Yellow Tray Icon (`^`):** On Windows 10 and Windows 11, new system tray icons may be hidden in the overflow area by default. Click the **Show hidden icons (`^`)** up-arrow near the bottom-right clock on your taskbar to find the yellow Godlu Eye Comfort icon (you can drag it onto the main taskbar so it stays visible).
