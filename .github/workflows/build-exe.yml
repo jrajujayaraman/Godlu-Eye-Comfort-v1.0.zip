@@ -1,0 +1,53 @@
+name: Build Godlu Eye Comfort v3.0 EXE
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - name: 1. Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 2. Build EXE with ps2exe
+        shell: pwsh
+        run: |
+          $ps1 = "GodluEyeComfort.ps1"
+          $ico = "eye_comfort.ico"
+          $exe = "GodluEyeComfort.exe"
+
+          Install-Module -Name ps2exe -Scope CurrentUser -Force
+          $params = @{
+            inputFile  = $ps1
+            outputFile = $exe
+            noConsole  = $true
+          }
+          if (Test-Path $ico) { $params.iconFile = $ico }
+          Invoke-ps2exe @params
+
+      - name: 3. Generate SHA-256 checksum
+        shell: pwsh
+        run: |
+          Get-FileHash "GodluEyeComfort.exe" -Algorithm SHA256 | Format-List | Out-File "GodluEyeComfort.exe.sha256.txt"
+
+      - name: 4. Upload EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GodluEyeComfort-v3.0-win
+          path: |
+            GodluEyeComfort.exe
+            GodluEyeComfort.exe.sha256.txt
+
+      - name: 5. Attach EXE to GitHub Release on tag push
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            GodluEyeComfort.exe
+            GodluEyeComfort.exe.sha256.txt
