@@ -75,6 +75,10 @@ and fine-tune brightness to whatever feels most restful for your eyes.
 ### Zina Distant-View & Blink Reminder
 ![Zina Eye Blink and Distant View Alert](zina-blink-alert.png)
 
+Calibration Panel showing the new **Reset Windows / Browser Defaults** button in v3.0:
+
+![Godlu Eye Comfort v3.0 Reset Button](reset-button.png)
+
 ## Download & Security Verification
 Download the `.zip` package **only** from the **[Releases](../../releases)** page on the right side of this repository.
 
