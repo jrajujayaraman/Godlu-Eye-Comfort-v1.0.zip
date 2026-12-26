@@ -1,6 +1,6 @@
 # GODLU EYE COMFORT
 **A lightweight Windows display, browser zoom, and eye-comfort utility**
-
+> **Tip:** To find this page quickly on Google, search `"Godlu Eye Comfort" site:github.com`
 ## Overview
 Godlu Eye Comfort helps reduce eye strain during extended desktop and reading sessions by automating monitor hardware brightness, contrast, Windows DPI scaling, browser/web layout zoom, and eye-comfort prompts in one simple utility.
 
