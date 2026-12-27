@@ -10,9 +10,9 @@ Godlu Eye Comfort helps reduce eye strain during extended desktop and reading se
 
 ## Why I Built Godlu Eye Comfort
 
-> *"Comfortable screens shouldn't require complicated settings—
-> especially when aging eyes or conditions like glaucoma make
-> reading exhausting."* GODLU Name God Look. Vision is gods gift to mankind, look is phonetically called Luk; I took the last letter K out to get GoDlu.
+> *"Comfortable screens shouldn't require complicated settings—especially when aging eyes or conditions like glaucoma make reading exhausting."*
+
+**Why the name "Godlu"?** It comes from *God Look*—vision is God's gift to mankind. *Look* is phonetically *Luk*, and removing the final *K* gives **Godlu**.
 
 **Godlu Eye Comfort** was created with a simple, heartfelt objective
 to share a free, one-click Windows display helper for older adults,
