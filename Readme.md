@@ -128,8 +128,8 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
 Only executables built directly from this repository's source code via GitHub Actions are signed. Bundled third-party utilities (such as `SetDPI.exe` and NirSoft freeware tools, including their original `.chm` and `readme.txt` files) remain untouched and are not signed with this certificate.
 
 **Team Roles:**
-* **Committers and Reviewers:** Jayaraman (`jrajujayaraman`)
-* **Approvers:** Jayaraman (`jrajujayaraman`)
+* **Committers and Reviewers:**J Raju (`jrajujayaraman`)
+* **Approvers:** J Raju (`jrajujayaraman`)
 
 **Privacy Policy:**
 This program will not transfer any information to other networked systems unless specifically requested by the user.
