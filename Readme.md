@@ -119,3 +119,17 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
    - *Alternative if Right-Click Fails or Closes Quickly:* Open Windows PowerShell, type `powershell -ExecutionPolicy Bypass -File ` (with a trailing space), drag and drop `Godlu Eye comfort MODIFIED .PS1` (not just a folder) into the window, and press `Enter`.
    - If the path contains spaces and did not auto-quote, wrap the path in double quotes (for example: `powershell -ExecutionPolicy Bypass -File "C:\Path\To\Godlu Eye comfort MODIFIED .PS1"`).
 2. **Find the Yellow Tray Icon (`^`):** On Windows 10 and Windows 11, new system tray icons may be hidden in the overflow area by default. Click the **Show hidden icons (`^`)** up-arrow near the bottom-right clock on your taskbar to find the yellow Godlu Eye Comfort icon (you can drag it onto the main taskbar so it stays visible).
+
+## Code signing policy
+
+*(Application pending)* — Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+**Scope & Build Process:**
+Only executables built directly from this repository's source code via GitHub Actions are signed. Bundled third-party utilities (such as `SetDPI.exe` and NirSoft freeware tools, including their original `.chm` and `readme.txt` files) remain untouched and are not signed with this certificate.
+
+**Team Roles:**
+* **Committers and Reviewers:** Jayaraman (`jrajujayaraman`)
+* **Approvers:** Jayaraman (`jrajujayaraman`)
+
+**Privacy Policy:**
+This program will not transfer any information to other networked systems unless specifically requested by the user.
