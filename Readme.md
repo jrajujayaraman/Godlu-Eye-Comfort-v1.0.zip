@@ -73,7 +73,7 @@ and fine-tune brightness to whatever feels most restful for your eyes.
 ### In-Page Zoom View
 ![In-page zoom view](zoom-demo.png)
 
-### Zina Distant-View & Blink Reminder
+### Zira Distant-View & Blink Reminder
 ![Zina Eye Blink and Distant View Alert](zina-blink-alert.png)
 
 Calibration Panel showing the new **Reset Windows / Browser Defaults** button in v3.0:
@@ -120,8 +120,6 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
    - If the path contains spaces and did not auto-quote, wrap the path in double quotes (for example: `powershell -ExecutionPolicy Bypass -File "C:\Path\To\Godlu Eye comfort MODIFIED .PS1"`).
 2. **Find the Yellow Tray Icon (`^`):** On Windows 10 and Windows 11, new system tray icons may be hidden in the overflow area by default. Click the **Show hidden icons (`^`)** up-arrow near the bottom-right clock on your taskbar to find the yellow Godlu Eye Comfort icon (you can drag it onto the main taskbar so it stays visible).
 
-## Code signing policy
-
 ## Security & Code Signing Transparency
 
 **Godlu Eye Comfort** is an independent, free, open-source project released under the MIT License. 
@@ -130,6 +128,6 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
 * **Open for Inspection:** All original `.bat`, `.vbs`, `.ahk`, and PowerShell scripts are plain text and fully open in this repository so anyone can inspect, audit, or modify them before running.
 * **Built-in Voice Reminders:** Eye-break voice alerts use the standard, built-in Windows **Microsoft Zira** text-to-speech voice—no external audio downloads or background internet access required.
 * **Third-Party Helper Tools:** Multi-PC display adjustments rely on lightweight, unmodified third-party utilities (such as `SetDPI.exe`).
-* ## License
+ ## License
 
 This project is licensed under the **MIT License** — you are free to use, modify, and share it for personal or community eye comfort. See the [LICENSE](LICENSE) file for the full text.
