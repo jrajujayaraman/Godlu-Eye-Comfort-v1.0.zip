@@ -122,14 +122,14 @@ Windows blocks local PowerShell scripts by default. You only need to unlock this
 
 ## Code signing policy
 
-*(Application pending)* — Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+## Security & Code Signing Transparency
 
-**Scope & Build Process:**
-Only executables built directly from this repository's source code via GitHub Actions are signed. Bundled third-party utilities (such as `SetDPI.exe` and NirSoft freeware tools, including their original `.chm` and `readme.txt` files) remain untouched and are not signed with this certificate.
+**Godlu Eye Comfort** is an independent, free, open-source project released under the MIT License. 
 
-**Team Roles:**
-* **Committers and Reviewers:**J Raju (`jrajujayaraman`)
-* **Approvers:** J Raju (`jrajujayaraman`)
+* **Unsigned Binaries:** The bundled executables/scripts are currently **unsigned** (not code-signed with a commercial certificate). Because of this, Windows SmartScreen or Windows Security may display an *"Unknown publisher"* warning when you first run the utility.
+* **Open for Inspection:** All original `.bat`, `.vbs`, `.ahk`, and PowerShell scripts are plain text and fully open in this repository so anyone can inspect, audit, or modify them before running.
+* **Built-in Voice Reminders:** Eye-break voice alerts use the standard, built-in Windows **Microsoft Zira** text-to-speech voice—no external audio downloads or background internet access required.
+* **Third-Party Helper Tools:** Multi-PC display adjustments rely on lightweight, unmodified third-party utilities (such as `SetDPI.exe`).
+* ## License
 
-**Privacy Policy:**
-This program will not transfer any information to other networked systems unless specifically requested by the user.
+This project is licensed under the **MIT License** — you are free to use, modify, and share it for personal or community eye comfort. See the [LICENSE](LICENSE) file for the full text.
